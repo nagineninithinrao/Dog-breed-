@@ -1,0 +1,110 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  box-sizing: content-box;
+  width: 100vw;
+  height: 100vh;
+}
+h1,
+h2,
+h4 {
+  color: white;
+}
+#ref {
+  margin-top: 100px;
+}
+#flex-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 1;
+  background-color: rgba(0, 255, 255, alpha);
+  padding: 20px;
+  margin: 0px;
+  text-align: center;
+}
+#result {
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+}
+.btn {
+  margin: 10px;
+  padding: 10px 15px;
+  font-weight: bold;
+  transition: 0.5s;
+  border: 2px solid white;
+  border-radius: 5px;
+  color: white;
+}
+.btn:hover {
+  transform: scale(1.1);
+  background: white;
+  color: #333;
+}
+#more {
+  margin: 10px;
+
+  font-weight: bold;
+  transition: 0.5s;
+}
+#more:hover {
+  transform: scale(1.1);
+}
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("./paws.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: blur(4px);
+  z-index: 0;
+}
+@media screen and (max-width: 400px) {
+  #flex-container #btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+button {
+  backdrop-filter: blur(10px);
+  background: transparent;
+  color: white;
+  padding: 10px 15px;
+}
+
+label {
+  color: white;
+}
+
+select {
+  padding: 10px;
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 5px;
+}
+
+.option {
+  margin: 10px;
+  padding: 10px 15px;
+  font-weight: bold;
+  transition: 0.5s;
+  border: 2px solid white;
+  border-radius: 5px;
+  color: rgb(0, 0, 0);
+  background: transparent;
+}
+.option:hover {
+  transform: scale(1.1);
+  color: #333;
+}
